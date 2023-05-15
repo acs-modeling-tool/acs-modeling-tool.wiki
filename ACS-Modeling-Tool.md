@@ -1,0 +1,5 @@
+ACS was initially published in [this article](https://ieeexplore.ieee.org/document/9497495) back in 2021, however, the work associated with this tool builds upon the initial release and also makes some substantial changes to the supported communication mechanisms and the type system. The syntax and semantics for ACS are available in the user documentation (see the "How to use" section). The syntax is also available in the UML Profile found in the profile plugin.
+
+This tool facilitates communication-oriented modeling of system of systems. It loosely resembles UML and is built from UML using a profile and custom constraints. We extend Papyrus as that was the best-supported environment for building a diagrammatic, domain-specific modeling language.
+
+![acs](./plugins/org.eclipse.papyrus.acs.documentation/resources/readme_example/example_acs_new.png)
