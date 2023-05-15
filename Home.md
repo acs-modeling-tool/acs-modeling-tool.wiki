@@ -2,8 +2,8 @@ The ACS methodology was initially published in [this article](https://ieeexplore
 
 This tool facilitates communication-oriented modeling of system of systems. It loosely resembles UML and is built from UML using a profile and custom constraints. We extend Papyrus as that was the best-supported environment for building a diagrammatic, domain-specific modeling language.
 
-example_acs_new
+![example_acs_new](https://github.com/acs-modeling-tool/acs-modeling-tool/assets/105488544/83dd1495-6f3b-4c55-a183-d9380b2c8fa4)
 
-EDIT THE BELOW LATER
+**EDIT THE BELOW LATER**
 
 The syntax and semantics for ACS are available in the user documentation (see the "How to use" section). The syntax is also available in the UML Profile found in the profile plugin.
