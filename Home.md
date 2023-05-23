@@ -8,4 +8,4 @@ This tool facilitates communication-oriented modeling of system of systems. It l
 **Wiki contents:**
 1. "[User guide](https://github.com/acs-modeling-tool/acs-modeling-tool/wiki/1.-User-guide)": Describes how to download, install, and use the pre-build releases of the tool, including a tutorial based on an example Library SoS.
 2. "[Developer guide](https://github.com/acs-modeling-tool/acs-modeling-tool/wiki/2.-Developer-guide)": Describes how to set up a development environment for the tool, and what to be aware of while setting up the environment and during development.
-3. "[Code structure](https://github.com/acs-modeling-tool/acs-modeling-tool/wiki/3.-Code-structure)": A description of the code base and what things do.
+3. "[Code structure](https://github.com/acs-modeling-tool/acs-modeling-tool/wiki/3.-Code-structure)": An overview of the code base.
